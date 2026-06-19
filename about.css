@@ -1,0 +1,9 @@
+body{
+    background-color: pink;
+    color: brown;
+}
+section{
+    text-align: center;
+    color: green;
+    font-family: 'Courier New', Courier, monospace;
+}
